@@ -1,0 +1,29 @@
+id: glazed_wall_39
+layer: module
+title: Glazed wall module, 39 in
+owner: Open Source Ecology
+license: CC-BY-SA-4.0
+version: 0.1.0
+status: active
+provenance:
+  author: Open Building Institute
+  drive_file_id: 1-v29dZ0YoSqDr042itHiQOmxm75mbgEe
+  original_filename: "Wall_Glazed_(3x8x6).sh3d"
+  source: "https://drive.google.com/drive/folders/0B0NG-lv1ELQvN3BiaTZHTGpTWFk"
+  linked_from: "https://wiki.opensourceecology.org/wiki/Aquaponic_Greenhouse_v2016"
+  instructions: "Wall Module - 39\" Glazed"
+  instructions_drive_file_id: 1aES5qXkAiNICJE2OMh77510RfNsr1LlNeoV_aQiFdpY
+interface:
+  system: obi_greenhouse
+  role: wall
+  width_in: 39.0
+  depth_in: 6.5
+  height_in: 96.0
+  exterior_face: -y
+slots:
+  icon: null
+  fab_drawing: null
+  bom: null
+  cheatsheet: null
+known_issues:
+  - "The middle stud is centred 24 in from one edge in the Sweet Home 3D model, not at the panel's centre line (19.5 in). Kept as modelled."

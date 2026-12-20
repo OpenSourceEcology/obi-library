@@ -1,0 +1,30 @@
+id: plywood_wall_48
+layer: module
+title: Plywood wall module, 48 in
+owner: Open Source Ecology
+license: CC-BY-SA-4.0
+version: 0.1.0
+status: active
+provenance:
+  author: Open Building Institute
+  drive_file_id: 1LRO2QM2xONX0N1QQ33u50oDvRg0EaeEw
+  original_filename: "Wall_Glazed_(4x8x6).sh3d"
+  source: "https://drive.google.com/drive/folders/0B0NG-lv1ELQvN3BiaTZHTGpTWFk"
+  linked_from: "https://wiki.opensourceecology.org/wiki/Aquaponic_Greenhouse_v2016"
+  instructions: "Wall Module - Plywood Wall"
+  instructions_drive_file_id: 1c4wzuTXyO6lBE6yZBb14UAKGXwGzH60ZSkEW3RWRKuE
+  original_filename_note: "No Sweet Home 3D model exists for this panel; framing taken from the 48 in glazed wall model."
+interface:
+  system: obi_greenhouse
+  role: wall
+  width_in: 48.0
+  depth_in: 6.0
+  height_in: 96.0
+  exterior_face: -y
+slots:
+  icon: null
+  fab_drawing: null
+  bom: null
+  cheatsheet: null
+known_issues:
+  - "No Sweet Home 3D model exists for the plywood wall. The entry is the 48 in glazed wall's framing from Wall_Glazed_(4x8x6).sh3d with one 0.5 in plywood sheet, 48 x 96 in, on the outer face and no battens, which matches the instruction deck's cut list."
