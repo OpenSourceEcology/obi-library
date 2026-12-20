@@ -1,0 +1,34 @@
+id: glazed_door_frame_48
+layer: module
+title: Door frame wall module with glazed door, 48 in
+owner: Open Source Ecology
+license: CC-BY-SA-4.0
+version: 0.1.0
+status: active
+provenance:
+  author: Open Building Institute
+  drive_file_id: 1u-ABbIZKSTKVc9B0kbbeKNAIEBOmOFh_
+  original_filename: "Door_Frame_(4x8x6).sh3d"
+  source: "https://drive.google.com/drive/folders/0B0NG-lv1ELQvN3BiaTZHTGpTWFk"
+  linked_from: "https://wiki.opensourceecology.org/wiki/Aquaponic_Greenhouse_v2016"
+  instructions: "Wall Module - Door Frame"
+  instructions_drive_file_id: 1PD-snoOe4a2br0V4hQ9ZJqFBATp_Vejo5YMdAZRhlCg
+  door_leaf_filename: "Door_Glazed_(4x8x3.5).sh3d"
+  door_leaf_drive_file_id: "1XvjAGAF85oYsEjMpN1Bb6ERWzOSSamf0"
+  door_leaf_instructions: "Wall Module - Glazed Door"
+  door_leaf_instructions_drive_file_id: "1nXNrgiOrO-sI8pOC0ZiQsB-59TrqE-2MmlKwuOMOa1M"
+interface:
+  system: obi_greenhouse
+  role: wall
+  width_in: 48.0
+  depth_in: 6.5
+  height_in: 96.0
+  exterior_face: -y
+slots:
+  icon: null
+  fab_drawing: null
+  bom: null
+  cheatsheet: null
+known_issues:
+  - "The three hinges and the door handle are hardware and are left out."
+  - "The model has four 1x2 battens (48 in and 13 in) over the transom glazing. The door frame instruction deck draws them but leaves them out of its materials list. The entry follows the model."

@@ -1,0 +1,34 @@
+envelope:
+  bbox_in:
+    x: [0.0, 48.0]
+    y: [-1.0, 6.5]
+    z: [0.0, 96.0]
+  tolerance_in: 0.05
+solids:
+  min_count: 23
+  roles:
+    - pattern: "Bottom_Plate"
+      count: 1
+    - pattern: "Top_Plate"
+      count: 1
+    - pattern: "Stud_*"
+      count: 3
+    - pattern: "Vent_Header_*"
+      count: 2
+    - pattern: "Glazing"
+      count: 1
+    - pattern: "Batten_*"
+      count: 4
+    - pattern: "Vent_Frame_*"
+      count: 4
+    - pattern: "Vent_Sash_*"
+      count: 4
+    - pattern: "Vent_Glazing"
+      count: 1
+    - pattern: "Vent_Hinge_*"
+      count: 2
+overlap:
+  tolerance_in3: 0.01
+  allowed_contact:
+    - ["Vent_Hinge_Rail", "Vent_Hinge_Strip"]
+params: []

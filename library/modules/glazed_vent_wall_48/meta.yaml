@@ -1,0 +1,31 @@
+id: glazed_vent_wall_48
+layer: module
+title: Glazed wall module with vent, 48 in
+owner: Open Source Ecology
+license: CC-BY-SA-4.0
+version: 0.1.0
+status: active
+provenance:
+  author: Open Building Institute
+  drive_file_id: 1bZg0MtDAIaf50UkIwoMPIHvgsi9u687W
+  original_filename: "Wall_Glazed_Vent_(4x8x6).sh3d"
+  source: "https://drive.google.com/drive/folders/0B0NG-lv1ELQvN3BiaTZHTGpTWFk"
+  linked_from: "https://wiki.opensourceecology.org/wiki/Aquaponic_Greenhouse_v2016"
+  instructions: "Wall Module - Glazed w/ Vent"
+  instructions_drive_file_id: 1YMHGAy6txahKc6rqIkim0JobSVEIy98QUeEzy-6TjGE
+interface:
+  system: obi_greenhouse
+  role: wall
+  width_in: 48.0
+  depth_in: 7.5
+  height_in: 96.0
+  exterior_face: -y
+slots:
+  icon: null
+  fab_drawing: null
+  bom: null
+  cheatsheet: null
+known_issues:
+  - "The instruction deck lists the two long 1x2 battens at 93 in; the Sweet Home 3D model has them at 69 in, running only along the fixed glazing. The entry follows the model."
+  - "In the model the vent's hinge rail (1x4 at elevation 15.711 in) overlaps the plywood hinge strip under it (top at 15.763 in) by about 0.05 in. Kept as modelled and allowed in expect.yaml."
+  - "The vent handle is hardware and is left out."
