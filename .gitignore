@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+.venv/
+out/
+reports/
+exported/
+slots/
+*.FCStd
+*.FCStd1
+.DS_Store

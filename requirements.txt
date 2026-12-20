@@ -1,0 +1,3 @@
+# Validator toolkit, shared with vcs-library. Pinned to an immutable commit;
+# bump deliberately.
+libtools @ git+https://github.com/OpenSourceEcology/vcs-library@9c3f5520c963951961c723f8d7340c9d7c8ddbff
