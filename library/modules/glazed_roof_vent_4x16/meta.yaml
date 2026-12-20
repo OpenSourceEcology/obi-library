@@ -1,0 +1,33 @@
+id: glazed_roof_vent_4x16
+layer: module
+title: Glazed roof module with vent, 4 x 16 ft
+owner: Open Source Ecology
+license: CC-BY-SA-4.0
+version: 0.1.0
+status: active
+provenance:
+  author: Open Building Institute
+  drive_file_id: 1-hpyx0u-VOkYJVA2tD4IcupkkWu8ExU9
+  original_filename: "Roof_Glazed_Vent_(4x16x8).sh3d"
+  source: "https://drive.google.com/drive/folders/0B0NG-lv1ELQvN3BiaTZHTGpTWFk"
+  linked_from: "https://wiki.opensourceecology.org/wiki/Aquaponic_Greenhouse_v2016"
+  instructions: "Glazed Roof w/ Vent"
+  instructions_drive_file_id: 1sDDhjvZuq1sNlfod68fnotceSifh1MXAB99QsBMquTU
+interface:
+  system: obi_greenhouse
+  role: roof
+  width_in: 48.25
+  depth_in: 192.0
+  height_in: 9.0
+  exterior_face: -y
+slots:
+  icon: null
+  fab_drawing: null
+  bom: null
+  cheatsheet: null
+known_issues:
+  - "The Glazed Roof w/ Vent deck gives vent dimensions only, with no materials list; the Sweet Home 3D model is the source of every board."
+  - "In the model the two vent glazing panes (24 in and 24.5 in) overlap each other by 7.75 in along the panel's length. Kept as modelled and allowed in expect.yaml."
+  - "The two vent handles are hardware and are left out."
+  - "The strip the model calls \"carpet\" (192 x 2 x 0.25 in, along one long edge) is kept as Seal_Strip."
+  - "The glazed face points up (+Z). interface.exterior_face only takes a horizontal axis and is set to -y as in vcs-library's flat ceiling entry; it does not describe the glazed face."
