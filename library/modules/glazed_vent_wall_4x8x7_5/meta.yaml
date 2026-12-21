@@ -1,0 +1,33 @@
+id: glazed_vent_wall_4x8x7_5
+layer: module
+title: Glazed wall module with vent, 4 x 8 ft, 7.5 in
+owner: Open Source Ecology
+license: CC-BY-SA-4.0
+version: 0.1.0
+status: active
+provenance:
+  author: Open Building Institute
+  drive_file_id: 0B0NG-lv1ELQvQWdmakNEX1VtMFU
+  drive_filename: "Wall_Glazed_Vent_(4x8x7.5).sh3d.zip"
+  original_filename: "Wall_Glazed_Vent_(4x8x7.5).sh3d"
+  upstream_file: "upstream/obi-2026-12-20/modules/Glazed Wall w_ Vent/4x8x7.5/Wall_Glazed_Vent_(4x8x7.5).sh3d"
+  source: "https://drive.google.com/drive/folders/0B0NG-lv1ELQvVW1ZLUZObTdJdXc"
+  linked_from: "https://www.openbuildinginstitute.org/portfolio/wall-glazed-w-vent/"
+interface:
+  system: obi
+  role: wall
+  width_in: 48.0
+  depth_in: 7.25
+  height_in: 96.0
+  exterior_face: -y
+slots:
+  icon: null
+  fab_drawing: null
+  bom: null
+  cheatsheet: null
+known_issues:
+  - "The fixed glazing (72 x 48 in) is hidden in the saved model; it is kept here, under its 1x2 battens."
+  - "The model also holds a hidden second vent pane (24 in) and handle; the entry keeps the visible 26 in vent pane and leaves the hidden pieces out."
+  - "The vent handle is hardware and is left out."
+  - "In the model the 1/8 in insect screen and the 1x3 vent frame both start at the face of the framing, so the screen overlaps the frame. Kept as modelled and allowed in expect.yaml."
+  - "OBI names the module 7.5 in thick; the model's pieces span 7.25 in."

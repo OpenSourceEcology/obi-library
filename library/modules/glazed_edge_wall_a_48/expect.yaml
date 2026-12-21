@@ -1,0 +1,24 @@
+envelope:
+  bbox_in:
+    x: [0.0, 48.0]
+    y: [-0.75, 5.5]
+    z: [0.0, 96.0]
+  tolerance_in: 0.05
+solids:
+  min_count: 11
+  roles:
+    - pattern: "Bottom_Plate"
+      count: 1
+    - pattern: "Top_Plate"
+      count: 1
+    - pattern: "Stud_*"
+      count: 4
+    - pattern: "Glazing"
+      count: 1
+    - pattern: "Batten_*"
+      count: 4
+overlap:
+  tolerance_in3: 0.01
+  allowed_contact:
+    - ["Batten_*", "Glazing"]
+params: []

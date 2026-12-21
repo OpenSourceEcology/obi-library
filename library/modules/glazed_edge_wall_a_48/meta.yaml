@@ -1,0 +1,29 @@
+id: glazed_edge_wall_a_48
+layer: module
+title: Glazed edge wall module A, 48 in (2015)
+owner: Open Source Ecology
+license: CC-BY-SA-4.0
+version: 0.1.0
+status: active
+provenance:
+  author: Open Building Institute
+  drive_file_id: 0B0NG-lv1ELQvWlRBRDhESk56Yms
+  original_filename: "GH_Wall_Glazed_Edge_A.sh3d"
+  upstream_file: "upstream/obi-2026-12-20/modular-greenhouse-2015/FeF Install/FeF Modules/MGS Wall_ Glazed Edge/SH3D/GH_Wall_Glazed_Edge_A.sh3d"
+  source: "https://drive.google.com/drive/folders/0B0NG-lv1ELQvb2QxR29OMEhRdWs"
+  linked_from: "https://wiki.opensourceecology.org/wiki/Aquaponic_Greenhouse"
+interface:
+  system: obi
+  role: wall
+  width_in: 48.0
+  depth_in: 6.25
+  height_in: 96.0
+  exterior_face: -y
+slots:
+  icon: null
+  fab_drawing: null
+  bom: null
+  cheatsheet: null
+known_issues:
+  - "In the model the 2x1 battens and the glazing both start at the face of the framing, so each batten overlaps the glazing by its 0.25 in thickness. Kept as modelled and allowed in expect.yaml."
+  - "The Modular Greenhouse System folder has no instruction deck for this panel; the model is the only source."

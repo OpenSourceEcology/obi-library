@@ -1,0 +1,31 @@
+id: glazed_roof_vent_4x16x9
+layer: module
+title: Glazed roof module with vent, 4 x 16 ft, 9 in
+owner: Open Source Ecology
+license: CC-BY-SA-4.0
+version: 0.1.0
+status: active
+provenance:
+  author: Open Building Institute
+  drive_file_id: 0B0NG-lv1ELQvR0o2UjdfTThjWEU
+  drive_filename: "Roof_Glazed_Vent_(4x16x9).sh3d.zip"
+  original_filename: "Roof_Glazed_Vent_(4x16x9).sh3d"
+  upstream_file: "upstream/obi-2026-12-20/modules/Glazed Roof w_ Vent/4x16x9/Roof_Glazed_Vent_(4x16x9).sh3d"
+  source: "https://drive.google.com/drive/folders/0B0NG-lv1ELQveVpuSGV5ZmFGeE0"
+  linked_from: "https://www.openbuildinginstitute.org/portfolio/roof-glazed-w-vent/"
+interface:
+  system: obi
+  role: roof
+  width_in: 48.0
+  depth_in: 192.0
+  height_in: 9.0
+  exterior_face: -y
+slots:
+  icon: null
+  fab_drawing: null
+  bom: null
+  cheatsheet: null
+known_issues:
+  - "The model also holds a hidden second vent pane (24.5 in), its handle and an insect screen; the entry keeps the visible vent pane and leaves the hidden pieces out."
+  - "The vent handle is hardware and is left out."
+  - "The top face points up (+Z). interface.exterior_face only takes a horizontal axis and is set to -y as in vcs-library's flat ceiling entry; it does not describe the top face."

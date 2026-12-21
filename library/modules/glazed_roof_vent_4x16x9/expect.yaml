@@ -1,0 +1,33 @@
+envelope:
+  bbox_in:
+    x: [0.0, 48.0]
+    y: [0.0, 192.0]
+    z: [0.0, 9.0]
+  tolerance_in: 0.05
+solids:
+  min_count: 34
+  roles:
+    - pattern: "Rafter_*"
+      count: 2
+    - pattern: "Rim_*"
+      count: 2
+    - pattern: "Nailer_*"
+      count: 2
+    - pattern: "Cross_*"
+      count: 7
+    - pattern: "Vent_Cleat_*"
+      count: 2
+    - pattern: "Glazing"
+      count: 1
+    - pattern: "Glazing_Strip_*"
+      count: 5
+    - pattern: "Vent_Glazing"
+      count: 1
+    - pattern: "Batten_*"
+      count: 6
+    - pattern: "Vent_Frame_*"
+      count: 6
+overlap:
+  tolerance_in3: 0.01
+  allowed_contact: []
+params: []

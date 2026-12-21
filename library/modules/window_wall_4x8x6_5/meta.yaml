@@ -1,0 +1,32 @@
+id: window_wall_4x8x6_5
+layer: module
+title: Window wall module, 4 x 8 ft, 6.5 in
+owner: Open Source Ecology
+license: CC-BY-SA-4.0
+version: 0.1.0
+status: active
+provenance:
+  author: Open Building Institute
+  drive_file_id: 0B0NG-lv1ELQvSFlUd1NUaDM2M1k
+  drive_filename: "sh3d.zip"
+  original_filename: "Window_(4x8x6.5).sh3d"
+  upstream_file: "upstream/obi-2026-12-20/modules/4x8x6.5/Window_(4x8x6.5).sh3d"
+  source: "https://drive.google.com/drive/folders/0B0NG-lv1ELQvTmZLeG8tNHVkcmc"
+  linked_from: "https://www.openbuildinginstitute.org/portfolio/wall-glazed-4ft/"
+interface:
+  system: obi
+  role: wall
+  width_in: 48.0
+  depth_in: 6.5
+  height_in: 96.0
+  exterior_face: -y
+slots:
+  icon: null
+  fab_drawing: null
+  bom: null
+  cheatsheet: null
+known_issues:
+  - "OBI's \"Wall – Glazed\" page links the Drive folder 4x8x6.5 that holds this model; OBI's Seed Home and Guest Studio list it as the Window (4x8x6.5) module."
+  - "The openable window is one piece in the model, `Window_Openable_(36x60x3.25)`, with no boards; it is one 36 x 60 x 3.25 in solid here."
+  - "The model does not say which face is the exterior. The Seed Home model draws this module with the window 24 to 84 in above the floor and on the outdoor face; the entry follows that."
+  - "OBI describes the module as having a cavity for insulation and names no insulation material; the model has no insulation piece, so the cavity is empty."
