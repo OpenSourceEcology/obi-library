@@ -1,0 +1,30 @@
+id: insulated_stem_wall_2x4x6_5
+layer: module
+title: Insulated stem wall module, 2 ft rise x 4 ft, 6.5 in
+owner: Open Source Ecology
+license: CC-BY-SA-4.0
+version: 0.1.0
+status: active
+provenance:
+  author: Open Building Institute
+  drive_file_id: 0B0NG-lv1ELQvWmdMSFJVMVFrOVk
+  drive_filename: "sh3d.zip"
+  original_filename: "StemWall_Insulated_(2x4x6.5).sh3d"
+  upstream_file: "upstream/obi-2026-12-20/modules/Insulated Stem Wall/2x4x6.5/StemWall_Insulated_(2x4x6.5).sh3d"
+  source: "https://drive.google.com/drive/folders/0B0NG-lv1ELQveTN2aTRlN1BTRDQ"
+  linked_from: "https://www.openbuildinginstitute.org/portfolio/stemwall/"
+interface:
+  system: obi
+  role: wall
+  width_in: 48.0
+  depth_in: 6.5
+  height_in: 24.0
+  exterior_face: -y
+slots:
+  icon: null
+  fab_drawing: null
+  bom: null
+  cheatsheet: null
+known_issues:
+  - "OBI describes the module as having a cavity for insulation and names no insulation material; the model has no insulation piece, so the cavity is empty."
+  - "Plywood covers both faces, so the model does not say which face is the exterior; the face drawn on top in the model (high z) is placed toward -Y."
