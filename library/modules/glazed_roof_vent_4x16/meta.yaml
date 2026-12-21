@@ -14,7 +14,7 @@ provenance:
   instructions: "Glazed Roof w/ Vent"
   instructions_drive_file_id: 1sDDhjvZuq1sNlfod68fnotceSifh1MXAB99QsBMquTU
 interface:
-  system: obi_greenhouse
+  system: obi
   role: roof
   width_in: 48.25
   depth_in: 192.0

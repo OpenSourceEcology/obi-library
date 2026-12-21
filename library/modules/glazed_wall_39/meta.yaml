@@ -14,7 +14,7 @@ provenance:
   instructions: "Wall Module - 39\" Glazed"
   instructions_drive_file_id: 1aES5qXkAiNICJE2OMh77510RfNsr1LlNeoV_aQiFdpY
 interface:
-  system: obi_greenhouse
+  system: obi
   role: wall
   width_in: 39.0
   depth_in: 6.5

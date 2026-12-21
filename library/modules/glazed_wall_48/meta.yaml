@@ -14,7 +14,7 @@ provenance:
   instructions: "Wall Module - 48\" Glazed"
   instructions_drive_file_id: 1vdLGHO_Xv0f-t2BJIQ0rIHRE4QT6RzPtyOdcPBcGjuU
 interface:
-  system: obi_greenhouse
+  system: obi
   role: wall
   width_in: 48.0
   depth_in: 6.5

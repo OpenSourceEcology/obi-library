@@ -15,7 +15,7 @@ provenance:
   instructions_drive_file_id: 1c4wzuTXyO6lBE6yZBb14UAKGXwGzH60ZSkEW3RWRKuE
   original_filename_note: "No Sweet Home 3D model exists for this panel; framing taken from the 48 in glazed wall model."
 interface:
-  system: obi_greenhouse
+  system: obi
   role: wall
   width_in: 48.0
   depth_in: 6.0

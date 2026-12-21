@@ -14,11 +14,11 @@ provenance:
   instructions: "Wall Module - Door Frame"
   instructions_drive_file_id: 1PD-snoOe4a2br0V4hQ9ZJqFBATp_Vejo5YMdAZRhlCg
   door_leaf_filename: "Door_Glazed_(4x8x3.5).sh3d"
-  door_leaf_drive_file_id: "1XvjAGAF85oYsEjMpN1Bb6ERWzOSSamf0"
+  door_leaf_drive_file_id: 1XvjAGAF85oYsEjMpN1Bb6ERWzOSSamf0
   door_leaf_instructions: "Wall Module - Glazed Door"
-  door_leaf_instructions_drive_file_id: "1nXNrgiOrO-sI8pOC0ZiQsB-59TrqE-2MmlKwuOMOa1M"
+  door_leaf_instructions_drive_file_id: 1nXNrgiOrO-sI8pOC0ZiQsB-59TrqE-2MmlKwuOMOa1M
 interface:
-  system: obi_greenhouse
+  system: obi
   role: wall
   width_in: 48.0
   depth_in: 6.5

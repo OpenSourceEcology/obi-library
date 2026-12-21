@@ -14,7 +14,7 @@ provenance:
   instructions: "Wall Module - Chicken Door"
   instructions_drive_file_id: 1Px8XHCR6iibDNy442hLghLvRqoMxJAz4Ux8wvPU5Aw4
 interface:
-  system: obi_greenhouse
+  system: obi
   role: wall
   width_in: 48.0
   depth_in: 6.5

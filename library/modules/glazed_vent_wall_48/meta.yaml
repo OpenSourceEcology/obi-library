@@ -14,7 +14,7 @@ provenance:
   instructions: "Wall Module - Glazed w/ Vent"
   instructions_drive_file_id: 1YMHGAy6txahKc6rqIkim0JobSVEIy98QUeEzy-6TjGE
 interface:
-  system: obi_greenhouse
+  system: obi
   role: wall
   width_in: 48.0
   depth_in: 7.5
