@@ -1,0 +1,22 @@
+envelope:
+  bbox_in:
+    x: [0.0, 96.0]
+    y: [0.0, 18.5]
+    z: [0.0, 72.0]
+  tolerance_in: 0.05
+solids:
+  min_count: 50
+  roles:
+    - pattern: "Upright_*"
+      count: 18
+    - pattern: "Shelf_*"
+      count: 24
+    - pattern: "Cleat_*"
+      count: 8
+overlap:
+  tolerance_in3: 0.01
+  allowed_contact:
+    - ["Shelf_*", "Upright_*"]
+    - ["Cleat_*", "Shelf_*"]
+    - ["Cleat_*", "Upright_*"]
+params: []

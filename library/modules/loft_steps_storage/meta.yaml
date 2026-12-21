@@ -1,0 +1,31 @@
+id: loft_steps_storage
+layer: module
+title: Loft steps with storage
+owner: Open Source Ecology
+license: CC-BY-SA-4.0
+version: 0.1.0
+status: active
+provenance:
+  author: Open Building Institute
+  drive_file_id: 0B0NG-lv1ELQvNWtUd0xFT08yTkU
+  drive_filename: "LoftStepsStorage.zip"
+  original_filename: "LoftSteps_w_Storage.sh3d"
+  upstream_file: "upstream/obi-2026-12-20/modules/Loft Steps w_ Storage/LoftSteps_w_Storage.sh3d"
+  source: "https://drive.google.com/drive/folders/0B0NG-lv1ELQvOE0wTjc5bVdaNEE"
+  linked_from: "https://www.openbuildinginstitute.org/portfolio/loft-steps-w-storage/"
+interface:
+  system: obi
+  role: assembly
+  width_in: 96.0
+  depth_in: 18.5
+  height_in: 72.0
+  exterior_face: -y
+slots:
+  icon: null
+  fab_drawing: null
+  bom: null
+  cheatsheet: null
+known_issues:
+  - "In the model some shelves and 2x2 cleats overlap the uprights or shelves they meet by 0.05 to 0.25 in. Kept as modelled and allowed in expect.yaml."
+  - "OBI notes that the top step is 4 in lower than the loft platform."
+  - "interface.exterior_face is required by the validator and is set to -y, the side the model draws at y = 0."

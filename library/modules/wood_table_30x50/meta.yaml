@@ -1,0 +1,29 @@
+id: wood_table_30x50
+layer: module
+title: Wood table, 30 x 50 in
+owner: Open Source Ecology
+license: CC-BY-SA-4.0
+version: 0.1.0
+status: active
+provenance:
+  author: Open Building Institute
+  drive_file_id: 0B0NG-lv1ELQvdzhFTC1GNHVjUVU
+  drive_filename: "WoodTable_(30x50x29).sh3d.zip"
+  original_filename: "WoodTable_(30x50x29).sh3d"
+  upstream_file: "upstream/obi-2026-12-20/modules/Wood Table/WoodTable_(30x50x29).sh3d"
+  source: "https://drive.google.com/drive/folders/0B0NG-lv1ELQvUHgzWDZHYW96YkU"
+  linked_from: "https://www.openbuildinginstitute.org/portfolio/wood-table/"
+interface:
+  system: obi
+  role: assembly
+  width_in: 50.0
+  depth_in: 30.0
+  height_in: 29.0
+  exterior_face: -y
+slots:
+  icon: null
+  fab_drawing: null
+  bom: null
+  cheatsheet: null
+known_issues:
+  - "interface.exterior_face is required by the validator and is set to -y, the side the model draws at y = 0."

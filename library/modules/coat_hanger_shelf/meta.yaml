@@ -1,0 +1,31 @@
+id: coat_hanger_shelf
+layer: module
+title: Coat hanger with shelf
+owner: Open Source Ecology
+license: CC-BY-SA-4.0
+version: 0.1.0
+status: active
+provenance:
+  author: Open Building Institute
+  drive_file_id: 0B0NG-lv1ELQvcTVyMzdwMGNrQnc
+  drive_filename: "Coat Hanger Shelf.zip"
+  original_filename: "CoatHanger w_ Shelf.sh3d"
+  upstream_file: "upstream/obi-2026-12-20/modules/Coat Hanger w_ Shelf/CoatHanger w_ Shelf.sh3d"
+  source: "https://drive.google.com/drive/folders/0B0NG-lv1ELQvQ1VaRzVseEdVdzA"
+  linked_from: "https://www.openbuildinginstitute.org/portfolio/coat-hanger-w-shelf/"
+interface:
+  system: obi
+  role: assembly
+  width_in: 60.0
+  depth_in: 7.5
+  height_in: 9.75
+  exterior_face: -y
+slots:
+  icon: null
+  fab_drawing: null
+  bom: null
+  cheatsheet: null
+known_issues:
+  - "The six coat hooks are hardware and are left out."
+  - "The two shelf brackets are 2x4 offcuts with a 45 degree cut; each is a right-angle wedge, vertical against the back and level under the shelf, as OBI's OBJ export draws them."
+  - "interface.exterior_face is required by the validator and is set to -y, the side the model draws at y = 0, the face that goes against the wall."
