@@ -1,4 +1,4 @@
-"""Compiler for chicken_door_wall_48: one Part::Box per board listed in schema.py."""
+"""Compiler for chicken_door_wall_48: one solid per piece listed in schema.py."""
 
 from obi_panels import build
 

@@ -1,4 +1,4 @@
-"""Compiler for glazed_door_frame_48: one Part::Box per board listed in schema.py."""
+"""Compiler for glazed_door_frame_48: one solid per piece listed in schema.py."""
 
 from obi_panels import build
 
