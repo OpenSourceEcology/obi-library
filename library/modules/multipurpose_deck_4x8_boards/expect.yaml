@@ -1,0 +1,21 @@
+envelope:
+  bbox_in:
+    x: [0.0, 48.0]
+    y: [0.0, 96.0]
+    z: [0.0, 5.0]
+  tolerance_in: 0.05
+solids:
+  min_count: 24
+  roles:
+    - pattern: "Rim_Side_*"
+      count: 2
+    - pattern: "Rim_End_*"
+      count: 2
+    - pattern: "Joist_*"
+      count: 7
+    - pattern: "Decking_*"
+      count: 13
+overlap:
+  tolerance_in3: 0.01
+  allowed_contact: []
+params: []

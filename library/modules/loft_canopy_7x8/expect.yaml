@@ -1,0 +1,22 @@
+envelope:
+  bbox_in:
+    x: [0.0, 83.25]
+    y: [0.0, 72.0]
+    z: [0.0, 60.0]
+  tolerance_in: 0.05
+solids:
+  min_count: 7
+  roles:
+    - pattern: "Post_*"
+      count: 3
+    - pattern: "Rail_*"
+      count: 2
+    - pattern: "Board_*"
+      count: 2
+overlap:
+  tolerance_in3: 0.01
+  allowed_contact:
+    - ["Board_*", "Rail_*"]
+    - ["Board_*", "Post_*"]
+    - ["Post_*", "Rail_*"]
+params: []

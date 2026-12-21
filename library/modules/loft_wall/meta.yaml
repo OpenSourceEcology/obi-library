@@ -1,0 +1,31 @@
+id: loft_wall
+layer: module
+title: Loft wall
+owner: Open Source Ecology
+license: CC-BY-SA-4.0
+version: 0.1.0
+status: active
+provenance:
+  author: Open Building Institute
+  drive_file_id: 0B0NG-lv1ELQvMWUtbDliV0d0eFU
+  drive_filename: "Loft_7x8.sh3d.zip"
+  original_filename: "Loft_7x8.sh3d"
+  upstream_file: "upstream/obi-2026-12-20/modules/Multipurpose Loft/Loft_7x8.sh3d"
+  source: "https://drive.google.com/drive/folders/0B0NG-lv1ELQvWGhMY0ExcHlyY1k"
+  linked_from: "https://www.openbuildinginstitute.org/portfolio/loft/"
+interface:
+  system: obi
+  role: assembly
+  width_in: 4.5
+  depth_in: 92.25
+  height_in: 76.0
+  exterior_face: -y
+slots:
+  icon: null
+  fab_drawing: null
+  bom: null
+  cheatsheet: null
+known_issues:
+  - "The model has the plywood only, with no framing of its own between the two layers."
+  - "In the model the two sheets of each layer overlap each other by 0.75 in at mid-length. Kept as modelled and allowed in expect.yaml."
+  - "interface.exterior_face is required by the validator and is set to -y, the side the model draws at y = 0."

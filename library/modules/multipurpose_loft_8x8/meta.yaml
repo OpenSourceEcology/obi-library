@@ -1,0 +1,31 @@
+id: multipurpose_loft_8x8
+layer: module
+title: Multipurpose loft, 8 x 8 ft
+owner: Open Source Ecology
+license: CC-BY-SA-4.0
+version: 0.1.0
+status: active
+provenance:
+  author: Open Building Institute
+  drive_file_id: 0B0NG-lv1ELQva1dMWVdyRjRMREk
+  drive_filename: "Loft_8x8.sh3d.zip"
+  original_filename: "Loft_8x8.sh3d"
+  upstream_file: "upstream/obi-2026-12-20/modules/Multipurpose Loft/Loft_8x8.sh3d"
+  source: "https://drive.google.com/drive/folders/0B0NG-lv1ELQvWGhMY0ExcHlyY1k"
+  linked_from: "https://www.openbuildinginstitute.org/portfolio/loft/"
+interface:
+  system: obi
+  role: assembly
+  width_in: 96.0
+  depth_in: 96.0
+  height_in: 87.25
+  exterior_face: -y
+slots:
+  icon: null
+  fab_drawing: null
+  bom: null
+  cheatsheet: null
+known_issues:
+  - "The model draws each platform as one 48 x 96 x 4 in piece. The entry builds each from the boards of the Multipurpose Deck with a plywood top (`multipurpose_deck_4x8_plywood`), whose size it matches; the piece names call it 4.25 in thick, the model and the deck are 4 in."
+  - "The paired 2x4 posts at mid-length stand where the two platforms' side rims meet, so each overlaps a rim by 0.75 x 1.5 in for the rim's 3.5 in depth. Kept as modelled and allowed in expect.yaml."
+  - "interface.exterior_face is required by the validator and is set to -y, the side the model draws at y = 0."

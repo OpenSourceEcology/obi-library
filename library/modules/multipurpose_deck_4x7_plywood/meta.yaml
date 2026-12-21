@@ -1,0 +1,30 @@
+id: multipurpose_deck_4x7_plywood
+layer: module
+title: Multipurpose deck module, 4 x 7 ft, plywood top
+owner: Open Source Ecology
+license: CC-BY-SA-4.0
+version: 0.1.0
+status: active
+provenance:
+  author: Open Building Institute
+  drive_file_id: 0B0NG-lv1ELQvczZuSmplOExIc2c
+  drive_filename: "Deck_(4x7).sh3d.zip"
+  original_filename: "Deck_(4x7).sh3d"
+  upstream_file: "upstream/obi-2026-12-20/modules/Multipurpose Deck/4x7/Deck_(4x7).sh3d"
+  source: "https://drive.google.com/drive/folders/0B0NG-lv1ELQvVmgyLXBOaG5HQlk"
+  linked_from: "https://www.openbuildinginstitute.org/portfolio/multipurpose-deck/"
+interface:
+  system: obi
+  role: floor
+  width_in: 48.0
+  depth_in: 84.0
+  height_in: 4.0
+  exterior_face: -y
+slots:
+  icon: null
+  fab_drawing: null
+  bom: null
+  cheatsheet: null
+known_issues:
+  - "Built from the model's 2x4 frame and its hidden 1/2 in plywood sheet, the configuration of OBI's `Deck Plywood (48x84x4)` model; the visible 2x4 decking is left out."
+  - "The top face points up (+Z). interface.exterior_face only takes a horizontal axis and is set to -y as in vcs-library's flat ceiling entry; it does not describe the top face."

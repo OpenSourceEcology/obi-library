@@ -1,0 +1,31 @@
+id: loft_canopy_8x8
+layer: module
+title: Loft canopy, 8 x 8 ft
+owner: Open Source Ecology
+license: CC-BY-SA-4.0
+version: 0.1.0
+status: active
+provenance:
+  author: Open Building Institute
+  drive_file_id: 0B0NG-lv1ELQva1dMWVdyRjRMREk
+  drive_filename: "Loft_8x8.sh3d.zip"
+  original_filename: "Loft_8x8.sh3d"
+  upstream_file: "upstream/obi-2026-12-20/modules/Multipurpose Loft/Loft_8x8.sh3d"
+  source: "https://drive.google.com/drive/folders/0B0NG-lv1ELQvWGhMY0ExcHlyY1k"
+  linked_from: "https://www.openbuildinginstitute.org/portfolio/loft/"
+interface:
+  system: obi
+  role: assembly
+  width_in: 95.25
+  depth_in: 71.9995
+  height_in: 60.0
+  exterior_face: -y
+slots:
+  icon: null
+  fab_drawing: null
+  bom: null
+  cheatsheet: null
+known_issues:
+  - "In the model the long 1x8 board overlaps the 2x2 rail and posts behind it by 0.375 in, and one post rises 1 in into the rail above it. Kept as modelled and allowed in expect.yaml."
+  - "The canopy posts stand on the loft's 2x2 guard cleats; this entry holds the canopy alone."
+  - "interface.exterior_face is required by the validator and is set to -y, the side the model draws at y = 0."

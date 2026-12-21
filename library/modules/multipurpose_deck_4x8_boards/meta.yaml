@@ -1,0 +1,31 @@
+id: multipurpose_deck_4x8_boards
+layer: module
+title: Multipurpose deck module, 4 x 8 ft, 2x4 decking
+owner: Open Source Ecology
+license: CC-BY-SA-4.0
+version: 0.1.0
+status: active
+provenance:
+  author: Open Building Institute
+  drive_file_id: 0B0NG-lv1ELQvQ3pvWlVUTlQ4ejA
+  drive_filename: "Deck_(4x8).sh3d.zip"
+  original_filename: "Deck_(4x8).sh3d"
+  upstream_file: "upstream/obi-2026-12-20/modules/Multipurpose Deck/4x8/Deck_(4x8).sh3d"
+  source: "https://drive.google.com/drive/folders/0B0NG-lv1ELQvV081QS1FRVF2dHM"
+  linked_from: "https://www.openbuildinginstitute.org/portfolio/multipurpose-deck/"
+interface:
+  system: obi
+  role: floor
+  width_in: 48.0
+  depth_in: 96.0
+  height_in: 5.0
+  exterior_face: -y
+slots:
+  icon: null
+  fab_drawing: null
+  bom: null
+  cheatsheet: null
+known_issues:
+  - "The model also holds hidden alternative tops (a 1/2 in plywood sheet, 2x4 decking 0.75 in thick and 1x4 boards); this entry is the visible configuration, which matches OBI's `Deck 2x4Boards (48x96x5)` model."
+  - "The ropes and eyebolts of the hanging-bed configuration are hardware and are left out."
+  - "The top face points up (+Z). interface.exterior_face only takes a horizontal axis and is set to -y as in vcs-library's flat ceiling entry; it does not describe the top face."
