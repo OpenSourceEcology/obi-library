@@ -1,0 +1,25 @@
+envelope:
+  bbox_in:
+    x: [0.0, 48.0]
+    y: [0.0, 192.0]
+    z: [0.0, 12.0]
+  tolerance_in: 0.05
+solids:
+  min_count: 30
+  roles:
+    - pattern: "Sheathing_Top_*"
+      count: 2
+    - pattern: "Sheathing_Bottom_*"
+      count: 2
+    - pattern: "Rafter_*"
+      count: 4
+    - pattern: "Rim_*"
+      count: 4
+    - pattern: "Nailer_*"
+      count: 4
+    - pattern: "Cross_*"
+      count: 14
+overlap:
+  tolerance_in3: 0.01
+  allowed_contact: []
+params: []

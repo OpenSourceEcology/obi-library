@@ -1,0 +1,30 @@
+id: insulated_roof_4x16x12
+layer: module
+title: Insulated roof module, 4 x 16 ft, 12 in
+owner: Open Source Ecology
+license: CC-BY-SA-4.0
+version: 0.1.0
+status: active
+provenance:
+  author: Open Building Institute
+  drive_file_id: 0B0NG-lv1ELQvaklwTzNFTWJJdmc
+  drive_filename: "Roof_Insulated_Flat_(4x16x12).sh3d.zip"
+  original_filename: "Roof_Insulated_Flat_(4x16x12).sh3d"
+  upstream_file: "upstream/obi-2026-12-20/modules/Insulated Roof/4x16x12/Roof_Insulated_Flat_(4x16x12).sh3d"
+  source: "https://drive.google.com/drive/folders/0B0NG-lv1ELQvUkRBZ2NmVEJybDQ"
+  linked_from: "https://www.openbuildinginstitute.org/portfolio/roof-insulated/"
+interface:
+  system: obi
+  role: roof
+  width_in: 48.0
+  depth_in: 192.0
+  height_in: 12.0
+  exterior_face: -y
+slots:
+  icon: null
+  fab_drawing: null
+  bom: null
+  cheatsheet: null
+known_issues:
+  - "OBI describes the module as having a cavity for insulation and names no insulation material; the model has no insulation piece, so the cavity is empty."
+  - "The top face points up (+Z). interface.exterior_face only takes a horizontal axis and is set to -y as in vcs-library's flat ceiling entry; it does not describe the top face."
